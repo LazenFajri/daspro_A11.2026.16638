@@ -27,9 +27,9 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-6_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
-<img src="https://img.shields.io/badge/SOURCE_FILES-37_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
+<img src="https://img.shields.io/badge/SOURCE_FILES-39_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
 <img src="https://img.shields.io/badge/DOKUMEN_PDF-31_Berkas-black?style=for-the-badge&labelColor=1a1a1a&color=E91E63" height="38" alt="Dokumen PDF" />
-<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-2640_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
+<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-2672_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
 
 </div>
 
@@ -44,7 +44,7 @@
 | `03` | **Daspro Latihan 3** | `Mini Project Perulangan, Deret Pola & Gandakan Teks/Angka` | `3 Kasus` | `3` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-3) |
 | `04` | **Tugas 1 — Fun Run & Half Marathon Activity Recorder** | `ADT Struct, String Parsing & Time Telemetry Aggregator` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-fun-run-aritmatika-dan-adt) |
 | `05` | **Tugas 1 — Praktikum Algoritma & Pemrograman (Kulino)** | `Aljabar, Percabangan (If-Else), Perulangan, & Pointer Dasar` | `7 Kasus` | `7` | `4` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-kulino) |
-| `06` | **Tugas 2 — Kondisi, Loop, & Array** | `Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++` | `9 Kasus` | `9` | `9` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-2-kondisi-loop-array) |
+| `06` | **Tugas 2 — Kondisi, Loop, & Array** | `Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++` | `11 Kasus` | `11` | `9` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-2-kondisi-loop-array) |
 
 ---
 
@@ -172,13 +172,15 @@
 
 > 📂 **Folder**: [`Tugas 2 Kondisi, Loop, Array`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array)  
 > 🎯 **Topik**: Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++  
-> 📈 **Statistik**: `9 File C++` | `9 Dokumen PDF` | `770 Baris Kode`
-> 🗂️ **Struktur Sub-Folder**: `Kasus 1 Membandingkan Harga Sepatu` • `Kasus 2 Data Sepatu Anggota Circle Lari` • `Kasus 3 Mencari Nilai Terbesar Dari 5 Data Sepatu` • `Kasus 4 Modifikasi Pengaturan Dari Besar ke Kecil` • `Kasus 5 Analisis Klasifikasi Karakteristik Bilangan Bulat` • `Kasus 6 Pengurutan Tiga Bilangan Bulat Dari Nilai Terbesar Menuju terkecil` • `Kasus 7 Translasi Bilangan Bulat Rentang 1 - 100 Menjadi String` • `Kasus 8 Translasi Kode Angka Menjadi Teks Representasif Menggunakan Struktur Pemilihan Bertingkat` • `Kasus 9 Komparasi Massa Dua Semangka Untuk Penentuan Bobot Terbesar`
+> 📈 **Statistik**: `11 File C++` | `9 Dokumen PDF` | `802 Baris Kode`
+> 🗂️ **Struktur Sub-Folder**: `Kasus 1 Membandingkan Harga Sepatu` • `Kasus 2 Data Sepatu Anggota Circle Lari` • `Kasus 3 Mencari Nilai Terbesar Dari 5 Data Sepatu` • `Kasus 4 Modifikasi Pengaturan Dari Besar ke Kecil` • `Kasus 5 Analisis Klasifikasi Karakteristik Bilangan Bulat` • `Kasus 6 Pengurutan Tiga Bilangan Bulat Dari Nilai Terbesar Menuju terkecil` • `Kasus 7 Translasi Bilangan Bulat Rentang 1 - 100 Menjadi String` • `Kasus 8 Translasi Kode Angka Menjadi Teks Representasif Menggunakan Struktur Pemilihan Bertingkat` • `Kasus 9 Komparasi Massa Dua Semangka Untuk Penentuan Bobot Terbesar` • `Kasus 10 Roti dan Kacang` • `Kasus 11 Jumlah Digit`
 
 | Sub-Folder / Modul | Berkas | Format | Ukuran | Baris | Deskripsi & Topik Pembahasan |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | 📁 `Kasus 1 Membandingkan Harga Sepatu` | [`Membandingkan Harga Sepatu.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%201%20Membandingkan%20Harga%20Sepatu/Membandingkan%20Harga%20Sepatu.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `6.1 KB` | `121` | Kasus 1 — Membandingkan Harga Sepatu |
 | 📁 `Kasus 1 Membandingkan Harga Sepatu` | [`Membandingkan Harga Sepatu.pdf`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%201%20Membandingkan%20Harga%20Sepatu/Membandingkan%20Harga%20Sepatu.pdf) | ![PDF](https://img.shields.io/badge/-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) | `63.7 KB` | — | Dokumen Laporan & Analisis — Kasus 1 (Membandingkan Harga Sepatu) |
+| 📁 `Kasus 10 Roti dan Kacang` | [`RotidanKacang.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%2010%20Roti%20dan%20Kacang/RotidanKacang.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `310 B` | `17` | Kasus 10 — Roti dan Kacang |
+| 📁 `Kasus 11 Jumlah Digit` | [`jumlahdigit.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%2011%20Jumlah%20Digit/jumlahdigit.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `258 B` | `15` | Kasus 11 — Jumlah Digit |
 | 📁 `Kasus 2 Data Sepatu Anggota Circle Lari` | [`Data Sepatu Anggota Circle Lari.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%202%20Data%20Sepatu%20Anggota%20Circle%20Lari/Data%20Sepatu%20Anggota%20Circle%20Lari.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `4.5 KB` | `94` | Kasus 2 — Data Sepatu Anggota Circle Lari |
 | 📁 `Kasus 2 Data Sepatu Anggota Circle Lari` | [`Data Sepatu Anggota Circle Lari.pdf`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%202%20Data%20Sepatu%20Anggota%20Circle%20Lari/Data%20Sepatu%20Anggota%20Circle%20Lari.pdf) | ![PDF](https://img.shields.io/badge/-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) | `54.5 KB` | — | Dokumen Laporan & Analisis — Kasus 2 (Data Sepatu Anggota Circle Lari) |
 | 📁 `Kasus 3 Mencari Nilai Terbesar Dari 5 Data Sepatu` | [`Mencari Nilai Terbesar Dari 5 Data Sepatu.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%203%20Mencari%20Nilai%20Terbesar%20Dari%205%20Data%20Sepatu/Mencari%20Nilai%20Terbesar%20Dari%205%20Data%20Sepatu.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2.7 KB` | `67` | Kasus 3 — Mencari Nilai Terbesar Dari 5 Data Sepatu |
@@ -203,6 +205,6 @@
 
 [![Last Commit](https://img.shields.io/github/last-commit/LazenFajri/daspro_A11.2026.16638?style=flat-square&logo=github&label=Terakhir%20Diperbarui&color=007ACC)](https://github.com/LazenFajri/daspro_A11.2026.16638/commits/main)
 
-<sub>Terakhir disinkronkan otomatis pada: <b>21 Oktober 2026, 07:49 WIB</b> • Dikelola oleh GitHub Actions</sub>
+<sub>Terakhir disinkronkan otomatis pada: <b>22 Oktober 2026, 08:16 WIB</b> • Dikelola oleh GitHub Actions</sub>
 
 </div>
