@@ -26,10 +26,10 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-6_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
-<img src="https://img.shields.io/badge/SOURCE_FILES-39_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
+<img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-8_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
+<img src="https://img.shields.io/badge/SOURCE_FILES-46_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
 <img src="https://img.shields.io/badge/DOKUMEN_PDF-31_Berkas-black?style=for-the-badge&labelColor=1a1a1a&color=E91E63" height="38" alt="Dokumen PDF" />
-<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-2672_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
+<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-3099_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
 
 </div>
 
@@ -39,16 +39,36 @@
 
 | No | Modul Tugas | Topik / Fokus Materi | Sub-Modul | File C++ | Dokumen | Status | Navigasi |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| `01` | **Daspro Latihan** | `C++ Algorithm & Implementation` | `16 Sub-Folder` | `14` | `14` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan) |
-| `02` | **Daspro Latihan 2** | `Percabangan Bertingkat, Autentikasi & Kalkulator Geometri Bangun Ruang` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-2) |
-| `03` | **Daspro Latihan 3** | `Mini Project Perulangan, Deret Pola & Gandakan Teks/Angka` | `3 Kasus` | `3` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-3) |
-| `04` | **Tugas 1 — Fun Run & Half Marathon Activity Recorder** | `ADT Struct, String Parsing & Time Telemetry Aggregator` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-fun-run-aritmatika-dan-adt) |
-| `05` | **Tugas 1 — Praktikum Algoritma & Pemrograman (Kulino)** | `Aljabar, Percabangan (If-Else), Perulangan, & Pointer Dasar` | `7 Kasus` | `7` | `4` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-kulino) |
-| `06` | **Tugas 2 — Kondisi, Loop, & Array** | `Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++` | `11 Kasus` | `11` | `9` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-2-kondisi-loop-array) |
+| `01` | **Array dan Sort** | `C++ Algorithm & Implementation` | `1 Sub-Folder` | `6` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#array-dan-sort) |
+| `02` | **Daspro Latihan** | `C++ Algorithm & Implementation` | `16 Sub-Folder` | `14` | `14` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan) |
+| `03` | **Daspro Latihan 2** | `Percabangan Bertingkat, Autentikasi & Kalkulator Geometri Bangun Ruang` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-2) |
+| `04` | **Daspro Latihan 3** | `Mini Project Perulangan, Deret Pola & Gandakan Teks/Angka` | `3 Kasus` | `3` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-3) |
+| `05` | **Remidi UTS** | `C++ Algorithm & Implementation` | — | `1` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#remidi-uts) |
+| `06` | **Tugas 1 — Fun Run & Half Marathon Activity Recorder** | `ADT Struct, String Parsing & Time Telemetry Aggregator` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-fun-run-aritmatika-dan-adt) |
+| `07` | **Tugas 1 — Praktikum Algoritma & Pemrograman (Kulino)** | `Aljabar, Percabangan (If-Else), Perulangan, & Pointer Dasar` | `7 Kasus` | `7` | `4` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-kulino) |
+| `08` | **Tugas 2 — Kondisi, Loop, & Array** | `Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++` | `11 Kasus` | `11` | `9` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-2-kondisi-loop-array) |
 
 ---
 
 ### 📑 Showcase & Arsip Modul
+
+<a id="array-dan-sort"></a>
+
+#### Array dan Sort
+
+> 📂 **Folder**: [`Array dan Sort`](./Array%20dan%20Sort)  
+> 🎯 **Topik**: C++ Algorithm & Implementation  
+> 📈 **Statistik**: `6 File C++` | `0 Dokumen PDF` | `298 Baris Kode`
+> 🗂️ **Struktur Sub-Folder**: `Project Sepatu Baru`
+
+| Sub-Folder / Modul | Berkas | Format | Ukuran | Baris | Deskripsi & Topik Pembahasan |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| — | [`adt.cpp`](./Array%20dan%20Sort/adt.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2 B` | `0` | Implementasi Program C++ |
+| — | [`Data.cpp`](./Array%20dan%20Sort/Data.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `642 B` | `31` | Implementasi Program C++ |
+| — | [`Fajri.cpp`](./Array%20dan%20Sort/Fajri.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `641 B` | `31` | Implementasi Program C++ |
+| — | [`Sepatu.cpp`](./Array%20dan%20Sort/Sepatu.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2 B` | `0` | Implementasi Program C++ |
+| — | [`sort.cpp`](./Array%20dan%20Sort/sort.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2 B` | `0` | Implementasi Program C++ |
+| 📁 `Project Sepatu Baru` | [`ProjectSepatuBaru.cpp`](./Array%20dan%20Sort/Project%20Sepatu%20Baru/ProjectSepatuBaru.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `9.5 KB` | `236` | Program Data Kepemilikan Sepatu Mahasiswa (Array, Nested Struct, & Sorting) |
 
 <a id="daspro-latihan"></a>
 
@@ -123,6 +143,18 @@
 | 📁 `Kasus 2` | [`15Oktober.cpp`](./Daspro%20Latihan%203/Kasus%202/15Oktober.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `793 B` | `31` | Rata - rata dan jumlah 4 bilangan |
 | 📁 `Kasus 3 Looping tanggal 15` | [`Looping15.cpp`](./Daspro%20Latihan%203/Kasus%203%20Looping%20tanggal%2015/Looping15.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `241 B` | `13` | Looping dari 80 sampai 10 |
 
+<a id="remidi-uts"></a>
+
+#### Remidi UTS
+
+> 📂 **Folder**: [`Remidi UTS`](./Remidi%20UTS)  
+> 🎯 **Topik**: C++ Algorithm & Implementation  
+> 📈 **Statistik**: `1 File C++` | `0 Dokumen PDF` | `129 Baris Kode`
+
+| Berkas | Format | Ukuran | Baris | Deskripsi & Topik Pembahasan |
+| :--- | :---: | :---: | :---: | :--- |
+| [`RemidiUTS.cpp`](./Remidi%20UTS/RemidiUTS.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `4.8 KB` | `129` | Program Simulasi Pembayaran Parkir |
+
 <a id="tugas-1-fun-run-aritmatika-dan-adt"></a>
 
 #### Tugas 1 — Fun Run & Half Marathon Activity Recorder
@@ -179,7 +211,7 @@
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | 📁 `Kasus 1 Membandingkan Harga Sepatu` | [`Membandingkan Harga Sepatu.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%201%20Membandingkan%20Harga%20Sepatu/Membandingkan%20Harga%20Sepatu.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `6.1 KB` | `121` | Kasus 1 — Membandingkan Harga Sepatu |
 | 📁 `Kasus 1 Membandingkan Harga Sepatu` | [`Membandingkan Harga Sepatu.pdf`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%201%20Membandingkan%20Harga%20Sepatu/Membandingkan%20Harga%20Sepatu.pdf) | ![PDF](https://img.shields.io/badge/-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) | `63.7 KB` | — | Dokumen Laporan & Analisis — Kasus 1 (Membandingkan Harga Sepatu) |
-| 📁 `Kasus 10 Roti dan Kacang` | [`RotidanKacang.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%2010%20Roti%20dan%20Kacang/RotidanKacang.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `310 B` | `17` | Kasus 10 — Roti dan Kacang |
+| 📁 `Kasus 10 Roti dan Kacang` | [`RotidanKacang.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%2010%20Roti%20dan%20Kacang/RotidanKacang.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `324 B` | `17` | Kasus 10 — Roti dan Kacang |
 | 📁 `Kasus 11 Jumlah Digit` | [`jumlahdigit.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%2011%20Jumlah%20Digit/jumlahdigit.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `258 B` | `15` | Kasus 11 — Jumlah Digit |
 | 📁 `Kasus 2 Data Sepatu Anggota Circle Lari` | [`Data Sepatu Anggota Circle Lari.cpp`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%202%20Data%20Sepatu%20Anggota%20Circle%20Lari/Data%20Sepatu%20Anggota%20Circle%20Lari.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `4.5 KB` | `94` | Kasus 2 — Data Sepatu Anggota Circle Lari |
 | 📁 `Kasus 2 Data Sepatu Anggota Circle Lari` | [`Data Sepatu Anggota Circle Lari.pdf`](./Tugas%202%20Kondisi%2C%20Loop%2C%20Array/Kasus%202%20Data%20Sepatu%20Anggota%20Circle%20Lari/Data%20Sepatu%20Anggota%20Circle%20Lari.pdf) | ![PDF](https://img.shields.io/badge/-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) | `54.5 KB` | — | Dokumen Laporan & Analisis — Kasus 2 (Data Sepatu Anggota Circle Lari) |
@@ -205,6 +237,6 @@
 
 [![Last Commit](https://img.shields.io/github/last-commit/LazenFajri/daspro_A11.2026.16638?style=flat-square&logo=github&label=Terakhir%20Diperbarui&color=007ACC)](https://github.com/LazenFajri/daspro_A11.2026.16638/commits/main)
 
-<sub>Terakhir disinkronkan otomatis pada: <b>22 Oktober 2026, 08:16 WIB</b> • Dikelola oleh GitHub Actions</sub>
+<sub>Terakhir disinkronkan otomatis pada: <b>1 Desember 2026, 13:15 WIB</b> • Dikelola oleh GitHub Actions</sub>
 
 </div>
