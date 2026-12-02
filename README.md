@@ -27,9 +27,9 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-8_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
-<img src="https://img.shields.io/badge/SOURCE_FILES-46_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
+<img src="https://img.shields.io/badge/SOURCE_FILES-53_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
 <img src="https://img.shields.io/badge/DOKUMEN_PDF-31_Berkas-black?style=for-the-badge&labelColor=1a1a1a&color=E91E63" height="38" alt="Dokumen PDF" />
-<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-3099_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
+<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-4886_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
 
 </div>
 
@@ -39,7 +39,7 @@
 
 | No | Modul Tugas | Topik / Fokus Materi | Sub-Modul | File C++ | Dokumen | Status | Navigasi |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| `01` | **Array dan Sort** | `C++ Algorithm & Implementation` | `1 Sub-Folder` | `6` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#array-dan-sort) |
+| `01` | **Array dan Sort** | `C++ Algorithm & Implementation` | `1 Sub-Folder` | `13` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#array-dan-sort) |
 | `02` | **Daspro Latihan** | `C++ Algorithm & Implementation` | `16 Sub-Folder` | `14` | `14` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan) |
 | `03` | **Daspro Latihan 2** | `Percabangan Bertingkat, Autentikasi & Kalkulator Geometri Bangun Ruang` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-2) |
 | `04` | **Daspro Latihan 3** | `Mini Project Perulangan, Deret Pola & Gandakan Teks/Angka` | `3 Kasus` | `3` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-3) |
@@ -58,16 +58,23 @@
 
 > 📂 **Folder**: [`Array dan Sort`](./Array%20dan%20Sort)  
 > 🎯 **Topik**: C++ Algorithm & Implementation  
-> 📈 **Statistik**: `6 File C++` | `0 Dokumen PDF` | `298 Baris Kode`
+> 📈 **Statistik**: `13 File C++` | `0 Dokumen PDF` | `2085 Baris Kode`
 > 🗂️ **Struktur Sub-Folder**: `Project Sepatu Baru`
 
 | Sub-Folder / Modul | Berkas | Format | Ukuran | Baris | Deskripsi & Topik Pembahasan |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | — | [`adt.cpp`](./Array%20dan%20Sort/adt.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2 B` | `0` | Implementasi Program C++ |
+| — | [`analisissuhuruangan.cpp`](./Array%20dan%20Sort/analisissuhuruangan.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `9.4 KB` | `254` | Program Pencatatan & Analisis Suhu Ruangan (Array 2D, Struct, While) |
+| — | [`array2D.cpp`](./Array%20dan%20Sort/array2D.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2.4 KB` | `76` | Pendataan Nilai Mahasiswa |
+| — | [`Array2DFixed.cpp`](./Array%20dan%20Sort/Array2DFixed.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `10.9 KB` | `304` | Program Pendataan & Analisis Nilai Mahasiswa (Array 2D, Struct, While) |
 | — | [`Data.cpp`](./Array%20dan%20Sort/Data.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `642 B` | `31` | Implementasi Program C++ |
 | — | [`Fajri.cpp`](./Array%20dan%20Sort/Fajri.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `641 B` | `31` | Implementasi Program C++ |
+| — | [`Mahasiswa.cpp`](./Array%20dan%20Sort/Mahasiswa.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `10.7 KB` | `275` | Program Pencatatan & Analisis Kehadiran Mahasiswa (Array 2D, Struct, While) |
+| — | [`NilaiKelas.cpp`](./Array%20dan%20Sort/NilaiKelas.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `12.2 KB` | `320` | Program Penilaian & Pemeringkatan Peserta Lomba (Array 2D, Struct, While) |
+| — | [`Pasar.cpp`](./Array%20dan%20Sort/Pasar.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `11.9 KB` | `317` | Program Analisis Penjualan Toko Roti (Array 2D, Struct, While) |
 | — | [`Sepatu.cpp`](./Array%20dan%20Sort/Sepatu.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2 B` | `0` | Implementasi Program C++ |
 | — | [`sort.cpp`](./Array%20dan%20Sort/sort.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2 B` | `0` | Implementasi Program C++ |
+| — | [`tempatparkir.cpp`](./Array%20dan%20Sort/tempatparkir.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `9.1 KB` | `241` | Program Monitoring & Visualisasi Area Parkir (Array 2D, Struct, While) |
 | 📁 `Project Sepatu Baru` | [`ProjectSepatuBaru.cpp`](./Array%20dan%20Sort/Project%20Sepatu%20Baru/ProjectSepatuBaru.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `9.5 KB` | `236` | Program Data Kepemilikan Sepatu Mahasiswa (Array, Nested Struct, & Sorting) |
 
 <a id="daspro-latihan"></a>
@@ -237,6 +244,6 @@
 
 [![Last Commit](https://img.shields.io/github/last-commit/LazenFajri/daspro_A11.2026.16638?style=flat-square&logo=github&label=Terakhir%20Diperbarui&color=007ACC)](https://github.com/LazenFajri/daspro_A11.2026.16638/commits/main)
 
-<sub>Terakhir disinkronkan otomatis pada: <b>1 Desember 2026, 13:15 WIB</b> • Dikelola oleh GitHub Actions</sub>
+<sub>Terakhir disinkronkan otomatis pada: <b>3 Desember 2026, 06:25 WIB</b> • Dikelola oleh GitHub Actions</sub>
 
 </div>
