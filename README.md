@@ -26,10 +26,10 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-8_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
-<img src="https://img.shields.io/badge/SOURCE_FILES-53_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
+<img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-9_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
+<img src="https://img.shields.io/badge/SOURCE_FILES-55_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
 <img src="https://img.shields.io/badge/DOKUMEN_PDF-31_Berkas-black?style=for-the-badge&labelColor=1a1a1a&color=E91E63" height="38" alt="Dokumen PDF" />
-<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-4886_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
+<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-4916_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
 
 </div>
 
@@ -39,14 +39,15 @@
 
 | No | Modul Tugas | Topik / Fokus Materi | Sub-Modul | File C++ | Dokumen | Status | Navigasi |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| `01` | **Array dan Sort** | `C++ Algorithm & Implementation` | `1 Sub-Folder` | `13` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#array-dan-sort) |
+| `01` | **Array dan Sort** | `C++ Algorithm & Implementation` | `1 Sub-Folder` | `14` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#array-dan-sort) |
 | `02` | **Daspro Latihan** | `C++ Algorithm & Implementation` | `16 Sub-Folder` | `14` | `14` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan) |
 | `03` | **Daspro Latihan 2** | `Percabangan Bertingkat, Autentikasi & Kalkulator Geometri Bangun Ruang` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-2) |
 | `04` | **Daspro Latihan 3** | `Mini Project Perulangan, Deret Pola & Gandakan Teks/Angka` | `3 Kasus` | `3` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-3) |
-| `05` | **Remidi UTS** | `C++ Algorithm & Implementation` | — | `1` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#remidi-uts) |
-| `06` | **Tugas 1 — Fun Run & Half Marathon Activity Recorder** | `ADT Struct, String Parsing & Time Telemetry Aggregator` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-fun-run-aritmatika-dan-adt) |
-| `07` | **Tugas 1 — Praktikum Algoritma & Pemrograman (Kulino)** | `Aljabar, Percabangan (If-Else), Perulangan, & Pointer Dasar` | `7 Kasus` | `7` | `4` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-kulino) |
-| `08` | **Tugas 2 — Kondisi, Loop, & Array** | `Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++` | `11 Kasus` | `11` | `9` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-2-kondisi-loop-array) |
+| `05` | **Fungsi dan Prosedur** | `C++ Algorithm & Implementation` | — | `1` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#fungsi-dan-prosedur) |
+| `06` | **Remidi UTS** | `C++ Algorithm & Implementation` | — | `1` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#remidi-uts) |
+| `07` | **Tugas 1 — Fun Run & Half Marathon Activity Recorder** | `ADT Struct, String Parsing & Time Telemetry Aggregator` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-fun-run-aritmatika-dan-adt) |
+| `08` | **Tugas 1 — Praktikum Algoritma & Pemrograman (Kulino)** | `Aljabar, Percabangan (If-Else), Perulangan, & Pointer Dasar` | `7 Kasus` | `7` | `4` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-kulino) |
+| `09` | **Tugas 2 — Kondisi, Loop, & Array** | `Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++` | `11 Kasus` | `11` | `9` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-2-kondisi-loop-array) |
 
 ---
 
@@ -58,7 +59,7 @@
 
 > 📂 **Folder**: [`Array dan Sort`](./Array%20dan%20Sort)  
 > 🎯 **Topik**: C++ Algorithm & Implementation  
-> 📈 **Statistik**: `13 File C++` | `0 Dokumen PDF` | `2085 Baris Kode`
+> 📈 **Statistik**: `14 File C++` | `0 Dokumen PDF` | `2097 Baris Kode`
 > 🗂️ **Struktur Sub-Folder**: `Project Sepatu Baru`
 
 | Sub-Folder / Modul | Berkas | Format | Ukuran | Baris | Deskripsi & Topik Pembahasan |
@@ -69,6 +70,7 @@
 | — | [`Array2DFixed.cpp`](./Array%20dan%20Sort/Array2DFixed.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `10.9 KB` | `304` | Program Pendataan & Analisis Nilai Mahasiswa (Array 2D, Struct, While) |
 | — | [`Data.cpp`](./Array%20dan%20Sort/Data.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `642 B` | `31` | Implementasi Program C++ |
 | — | [`Fajri.cpp`](./Array%20dan%20Sort/Fajri.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `641 B` | `31` | Implementasi Program C++ |
+| — | [`LuasSegitiga.cpp`](./Array%20dan%20Sort/LuasSegitiga.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `292 B` | `12` | Implementasi Program C++ |
 | — | [`Mahasiswa.cpp`](./Array%20dan%20Sort/Mahasiswa.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `10.7 KB` | `275` | Program Pencatatan & Analisis Kehadiran Mahasiswa (Array 2D, Struct, While) |
 | — | [`NilaiKelas.cpp`](./Array%20dan%20Sort/NilaiKelas.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `12.2 KB` | `320` | Program Penilaian & Pemeringkatan Peserta Lomba (Array 2D, Struct, While) |
 | — | [`Pasar.cpp`](./Array%20dan%20Sort/Pasar.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `11.9 KB` | `317` | Program Analisis Penjualan Toko Roti (Array 2D, Struct, While) |
@@ -149,6 +151,18 @@
 | 📁 `Kasus 1 Looping` | [`Int and String.cpp`](./Daspro%20Latihan%203/Kasus%201%20Looping/Int%20and%20String.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `7.9 KB` | `228` | Mini Project Looping |
 | 📁 `Kasus 2` | [`15Oktober.cpp`](./Daspro%20Latihan%203/Kasus%202/15Oktober.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `793 B` | `31` | Rata - rata dan jumlah 4 bilangan |
 | 📁 `Kasus 3 Looping tanggal 15` | [`Looping15.cpp`](./Daspro%20Latihan%203/Kasus%203%20Looping%20tanggal%2015/Looping15.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `241 B` | `13` | Looping dari 80 sampai 10 |
+
+<a id="fungsi-dan-prosedur"></a>
+
+#### Fungsi dan Prosedur
+
+> 📂 **Folder**: [`Fungsi dan Prosedur`](./Fungsi%20dan%20Prosedur)  
+> 🎯 **Topik**: C++ Algorithm & Implementation  
+> 📈 **Statistik**: `1 File C++` | `0 Dokumen PDF` | `18 Baris Kode`
+
+| Berkas | Format | Ukuran | Baris | Deskripsi & Topik Pembahasan |
+| :--- | :---: | :---: | :---: | :--- |
+| [`TampilkanLuas.cpp`](./Fungsi%20dan%20Prosedur/TampilkanLuas.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `462 B` | `18` | Prosedur untuk menghitung dan menampilkan luas segitiga |
 
 <a id="remidi-uts"></a>
 
@@ -244,6 +258,6 @@
 
 [![Last Commit](https://img.shields.io/github/last-commit/LazenFajri/daspro_A11.2026.16638?style=flat-square&logo=github&label=Terakhir%20Diperbarui&color=007ACC)](https://github.com/LazenFajri/daspro_A11.2026.16638/commits/main)
 
-<sub>Terakhir disinkronkan otomatis pada: <b>3 Desember 2026, 06:25 WIB</b> • Dikelola oleh GitHub Actions</sub>
+<sub>Terakhir disinkronkan otomatis pada: <b>3 Desember 2026, 08:42 WIB</b> • Dikelola oleh GitHub Actions</sub>
 
 </div>
