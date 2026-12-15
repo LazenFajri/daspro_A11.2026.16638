@@ -26,10 +26,10 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-9_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
-<img src="https://img.shields.io/badge/SOURCE_FILES-109_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
-<img src="https://img.shields.io/badge/DOKUMEN_PDF-31_Berkas-black?style=for-the-badge&labelColor=1a1a1a&color=E91E63" height="38" alt="Dokumen PDF" />
-<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-11136_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
+<img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-10_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
+<img src="https://img.shields.io/badge/SOURCE_FILES-118_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
+<img src="https://img.shields.io/badge/DOKUMEN_PDF-32_Berkas-black?style=for-the-badge&labelColor=1a1a1a&color=E91E63" height="38" alt="Dokumen PDF" />
+<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-11427_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
 
 </div>
 
@@ -40,14 +40,15 @@
 | No | Modul Tugas | Topik / Fokus Materi | Sub-Modul | File C++ | Dokumen | Status | Navigasi |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
 | `01` | **Array dan Sort** | `C++ Algorithm & Implementation` | `1 Sub-Folder` | `14` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#array-dan-sort) |
-| `02` | **Daspro Latihan** | `C++ Algorithm & Implementation` | `16 Sub-Folder` | `14` | `14` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan) |
-| `03` | **Daspro Latihan 2** | `Percabangan Bertingkat, Autentikasi & Kalkulator Geometri Bangun Ruang` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-2) |
-| `04` | **Daspro Latihan 3** | `Mini Project Perulangan, Deret Pola & Gandakan Teks/Angka` | `3 Kasus` | `3` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-3) |
-| `05` | **Fungsi dan Prosedur** | `C++ Algorithm & Implementation` | `42 Sub-Folder` | `55` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#fungsi-dan-prosedur) |
-| `06` | **Remidi UTS** | `C++ Algorithm & Implementation` | — | `1` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#remidi-uts) |
-| `07` | **Tugas 1 — Fun Run & Half Marathon Activity Recorder** | `ADT Struct, String Parsing & Time Telemetry Aggregator` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-fun-run-aritmatika-dan-adt) |
-| `08` | **Tugas 1 — Praktikum Algoritma & Pemrograman (Kulino)** | `Aljabar, Percabangan (If-Else), Perulangan, & Pointer Dasar` | `7 Kasus` | `7` | `4` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-kulino) |
-| `09` | **Tugas 2 — Kondisi, Loop, & Array** | `Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++` | `11 Kasus` | `11` | `9` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-2-kondisi-loop-array) |
+| `02` | **Buku_Praktis_Kecil** | `C++ Algorithm & Implementation` | `1 Sub-Folder` | `9` | `1` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#buku_praktis_kecil) |
+| `03` | **Daspro Latihan** | `C++ Algorithm & Implementation` | `16 Sub-Folder` | `14` | `14` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan) |
+| `04` | **Daspro Latihan 2** | `Percabangan Bertingkat, Autentikasi & Kalkulator Geometri Bangun Ruang` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-2) |
+| `05` | **Daspro Latihan 3** | `Mini Project Perulangan, Deret Pola & Gandakan Teks/Angka` | `3 Kasus` | `3` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#daspro-latihan-3) |
+| `06` | **Fungsi dan Prosedur** | `C++ Algorithm & Implementation` | `42 Sub-Folder` | `55` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#fungsi-dan-prosedur) |
+| `07` | **Remidi UTS** | `C++ Algorithm & Implementation` | — | `1` | `0` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#remidi-uts) |
+| `08` | **Tugas 1 — Fun Run & Half Marathon Activity Recorder** | `ADT Struct, String Parsing & Time Telemetry Aggregator` | `2 Kasus` | `2` | `2` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-fun-run-aritmatika-dan-adt) |
+| `09` | **Tugas 1 — Praktikum Algoritma & Pemrograman (Kulino)** | `Aljabar, Percabangan (If-Else), Perulangan, & Pointer Dasar` | `7 Kasus` | `7` | `4` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-1-kulino) |
+| `10` | **Tugas 2 — Kondisi, Loop, & Array** | `Pengambilan Keputusan (If-Else), Perulangan, & Pemrosesan Array C++` | `11 Kasus` | `11` | `9` | <span style="color:#4CAF50">●</span> Selesai | [Buka Detail](#tugas-2-kondisi-loop-array) |
 
 ---
 
@@ -78,6 +79,29 @@
 | — | [`sort.cpp`](./Array%20dan%20Sort/sort.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2 B` | `0` | Implementasi Program C++ |
 | — | [`tempatparkir.cpp`](./Array%20dan%20Sort/tempatparkir.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `9.1 KB` | `241` | Program Monitoring & Visualisasi Area Parkir (Array 2D, Struct, While) |
 | 📁 `Project Sepatu Baru` | [`ProjectSepatuBaru.cpp`](./Array%20dan%20Sort/Project%20Sepatu%20Baru/ProjectSepatuBaru.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `9.5 KB` | `236` | Program Data Kepemilikan Sepatu Mahasiswa (Array, Nested Struct, & Sorting) |
+
+<a id="buku_praktis_kecil"></a>
+
+#### Buku_Praktis_Kecil
+
+> 📂 **Folder**: [`Buku_Praktis_Kecil`](./Buku_Praktis_Kecil)  
+> 🎯 **Topik**: C++ Algorithm & Implementation  
+> 📈 **Statistik**: `9 File C++` | `1 Dokumen PDF` | `291 Baris Kode`
+> 🗂️ **Struktur Sub-Folder**: `Latihan Mandiri`
+
+| Sub-Folder / Modul | Berkas | Format | Ukuran | Baris | Deskripsi & Topik Pembahasan |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| — | [`DASPRO_buku_kecil.pdf`](./Buku_Praktis_Kecil/DASPRO_buku_kecil.pdf) | ![PDF](https://img.shields.io/badge/-PDF-red?style=flat-square&logo=adobeacrobatreader&logoColor=white) | `381.0 KB` | — | Dokumen Analisis / Notasi Algoritmik / Laporan |
+| 📁 `Latihan Mandiri` | [`Latihan 1 Durasi Lewat Tengah Malam.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%201%20Durasi%20Lewat%20Tengah%20Malam.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `1014 B` | `34` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Latihan 2 Urut Tiga Bilangan Menurun.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%202%20Urut%20Tiga%20Bilangan%20Menurun.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `809 B` | `29` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Latihan 3 Kalkulator Modulus.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%203%20Kalkulator%20Modulus.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `1.3 KB` | `49` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Latihan 4 Jumlah dan Rata Array.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%204%20Jumlah%20dan%20Rata%20Array.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `563 B` | `25` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Latihan 5 Jam Paling Awal.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%205%20Jam%20Paling%20Awal.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `933 B` | `38` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Latihan 6 Input Balok Prosedur.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%206%20Input%20Balok%20Prosedur.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `743 B` | `30` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Latihan 7 Tampil Balok Prosedur.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%207%20Tampil%20Balok%20Prosedur.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `959 B` | `37` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Latihan 8 Function IsKubus.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%208%20Function%20IsKubus.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `629 B` | `24` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Latihan 9 Volume Dua Balok.cpp`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Latihan%209%20Volume%20Dua%20Balok.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `686 B` | `25` | JUDUL |
+| 📁 `Latihan Mandiri` | [`Dry-Run dan Checklist.md`](./Buku_Praktis_Kecil/Latihan%20Mandiri/Dry-Run%20dan%20Checklist.md) | ![Doc](https://img.shields.io/badge/-Docs-blue?style=flat-square) | `10.7 KB` | — | Berkas MD |
 
 <a id="daspro-latihan"></a>
 
@@ -315,6 +339,6 @@
 
 [![Last Commit](https://img.shields.io/github/last-commit/LazenFajri/daspro_A11.2026.16638?style=flat-square&logo=github&label=Terakhir%20Diperbarui&color=007ACC)](https://github.com/LazenFajri/daspro_A11.2026.16638/commits/main)
 
-<sub>Terakhir disinkronkan otomatis pada: <b>14 Desember 2026, 18:59 WIB</b> • Dikelola oleh GitHub Actions</sub>
+<sub>Terakhir disinkronkan otomatis pada: <b>15 Desember 2026, 19:22 WIB</b> • Dikelola oleh GitHub Actions</sub>
 
 </div>
