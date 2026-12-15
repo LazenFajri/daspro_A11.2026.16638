@@ -29,7 +29,7 @@
 <img src="https://img.shields.io/badge/TOTAL_MODUL_TUGAS-10_Modul-black?style=for-the-badge&labelColor=1a1a1a&color=007ACC" height="38" alt="Total Modul" />
 <img src="https://img.shields.io/badge/SOURCE_FILES-118_Files-black?style=for-the-badge&labelColor=1a1a1a&color=4CAF50" height="38" alt="Source Files" />
 <img src="https://img.shields.io/badge/DOKUMEN_PDF-32_Berkas-black?style=for-the-badge&labelColor=1a1a1a&color=E91E63" height="38" alt="Dokumen PDF" />
-<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-11427_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
+<img src="https://img.shields.io/badge/TOTAL_BARIS_KODE-11450_LOC-black?style=for-the-badge&labelColor=1a1a1a&color=FF9800" height="38" alt="Total LOC" />
 
 </div>
 
@@ -182,7 +182,7 @@
 
 > 📂 **Folder**: [`Fungsi dan Prosedur`](./Fungsi%20dan%20Prosedur)  
 > 🎯 **Topik**: C++ Algorithm & Implementation  
-> 📈 **Statistik**: `55 File C++` | `2 Header` | `0 Dokumen PDF` | `6238 Baris Kode`
+> 📈 **Statistik**: `55 File C++` | `2 Header` | `0 Dokumen PDF` | `6261 Baris Kode`
 > 🗂️ **Struktur Sub-Folder**: `Array dan Sort` • `Array dan Sort/Project Sepatu Baru` • `Daspro Latihan 2/Kasus 1 Autentikasi Login Bertingkat` • `Daspro Latihan 2/Kasus 2 Kalkulator Geometri Bangun Ruang` • `Daspro Latihan 3/Kasus 1 Looping` • `Daspro Latihan 3/Kasus 2` • `Daspro Latihan 3/Kasus 3 Looping tanggal 15` • `Daspro Latihan/Latihan 1/Kasus 1 Data Sepatu Sederhana` • `Daspro Latihan/Latihan 1/Kasus 2 Input Data Sepatu Interaktif` • `Daspro Latihan/Latihan 1/Kasus 3 Pencatatan Spesifikasi Lengkap Sepatu` • `Daspro Latihan/Latihan 1/Kasus 4 Kalkulasi Nilai Total Aset Stok Sepatu` • `Daspro Latihan/Latihan 1/Kasus 5 Infografis Koleksi Kendaraan Mahasiswa ADT dan Array` • `Daspro Latihan/Latihan 1/Kasus 6 Inventaris Barang Pribadi Mahasiswa` • `Daspro Latihan/Latihan 1/Kasus 7 Estimasi Tinggi Gedung` • `Daspro Latihan/Latihan 2/Kasus 1 Data KTP` • `Daspro Latihan/Latihan 2/Kasus 2 Perhitungan Volume Balok` • `Daspro Latihan/Latihan 2/Kasus 3 Rata Rata Volume Dua Kardus` • `Daspro Latihan/Latihan 2/Kasus 4 Fungsi Matematika Persamaan Kubik` • `Daspro Latihan/Latihan 2/Kasus 5 Kepemilikan Sepatu Mahasiswa` • `Daspro Latihan/Latihan 2/Kasus 6 Perbandingan Dan Pengurutan 3 Bilangan` • `Daspro Latihan/Latihan 2/Kasus 7 Konversi Angka Menjadi Kata` • `Remidi UTS` • `Tugas 1 Fun Run Aritmatika dan ADT/Kasus 1 Pencatatan Data Lari Nadia` • `Tugas 1 Fun Run Aritmatika dan ADT/Kasus 2 Rekap KM Splits Half Marathon` • `Tugas 1 Kulino/kasus 1` • `Tugas 1 Kulino/Kasus 2` • `Tugas 1 Kulino/Kasus 3` • `Tugas 1 Kulino/Kasus 4` • `Tugas 1 Kulino/Kasus 5` • `Tugas 1 Kulino/Kasus 6` • `Tugas 1 Kulino/Kasus 7` • `Tugas 2 Kondisi, Loop, Array/Kasus 1 Membandingkan Harga Sepatu` • `Tugas 2 Kondisi, Loop, Array/Kasus 2 Data Sepatu Anggota Circle Lari` • `Tugas 2 Kondisi, Loop, Array/Kasus 3 Mencari Nilai Terbesar Dari 5 Data Sepatu` • `Tugas 2 Kondisi, Loop, Array/Kasus 4 Modifikasi Pengaturan Dari Besar ke Kecil` • `Tugas 2 Kondisi, Loop, Array/Kasus 5 Analisis Klasifikasi Karakteristik Bilangan Bulat` • `Tugas 2 Kondisi, Loop, Array/Kasus 6 Pengurutan Tiga Bilangan Bulat Dari Nilai Terbesar Menuju terkecil` • `Tugas 2 Kondisi, Loop, Array/Kasus 7 Translasi Bilangan Bulat Rentang 1 - 100 Menjadi String` • `Tugas 2 Kondisi, Loop, Array/Kasus 8 Translasi Kode Angka Menjadi Teks Representasif Menggunakan Struktur Pemilihan Bertingkat` • `Tugas 2 Kondisi, Loop, Array/Kasus 9 Komparasi Massa Dua Semangka Untuk Penentuan Bobot Terbesar` • `Tugas 2 Kondisi, Loop, Array/Kasus 10 Roti dan Kacang` • `Tugas 2 Kondisi, Loop, Array/Kasus 11 Jumlah Digit`
 
 | Sub-Folder / Modul | Berkas | Format | Ukuran | Baris | Deskripsi & Topik Pembahasan |
@@ -191,7 +191,7 @@
 | 📁 `Array dan Sort` | [`adt.cpp`](./Fungsi%20dan%20Prosedur/Array%20dan%20Sort/adt.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `590 B` | `21` | Program Kosong (Konversi dari adt.cpp) |
 | 📁 `Array dan Sort` | [`analisissuhuruangan.cpp`](./Fungsi%20dan%20Prosedur/Array%20dan%20Sort/analisissuhuruangan.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `10.0 KB` | `228` | Program Pencatatan & Analisis Suhu Ruangan (Array 2D, Struct, Fungsi dan Prosedur) |
 | 📁 `Array dan Sort` | [`array2D.cpp`](./Fungsi%20dan%20Prosedur/Array%20dan%20Sort/array2D.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2.3 KB` | `73` | Program Pendataan Nilai Mahasiswa (Array 2 Dimensi, Fungsi dan Prosedur) |
-| 📁 `Array dan Sort` | [`Array2DFixed.cpp`](./Fungsi%20dan%20Prosedur/Array%20dan%20Sort/Array2DFixed.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `10.4 KB` | `254` | Program Pendataan & Analisis Nilai Mahasiswa (Array 2D, Struct, Fungsi dan Prosedur) |
+| 📁 `Array dan Sort` | [`Array2DFixed.cpp`](./Fungsi%20dan%20Prosedur/Array%20dan%20Sort/Array2DFixed.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `9.9 KB` | `277` | Program Pendataan & Analisis Nilai Mahasiswa (Array 2D, Struct, Fungsi dan |
 | 📁 `Array dan Sort` | [`Data.cpp`](./Fungsi%20dan%20Prosedur/Array%20dan%20Sort/Data.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2.0 KB` | `70` | Program Pengurutan Data Terbesar (Descending) dengan Fungsi dan Prosedur |
 | 📁 `Array dan Sort` | [`Fajri.cpp`](./Fungsi%20dan%20Prosedur/Array%20dan%20Sort/Fajri.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `2.0 KB` | `70` | Program Pengurutan Data Terkecil (Ascending) dengan Fungsi dan Prosedur |
 | 📁 `Array dan Sort` | [`LuasSegitiga.cpp`](./Fungsi%20dan%20Prosedur/Array%20dan%20Sort/LuasSegitiga.cpp) | ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | `1.4 KB` | `43` | Program Menghitung Luas Segitiga dengan Fungsi dan Prosedur |
@@ -339,6 +339,6 @@
 
 [![Last Commit](https://img.shields.io/github/last-commit/LazenFajri/daspro_A11.2026.16638?style=flat-square&logo=github&label=Terakhir%20Diperbarui&color=007ACC)](https://github.com/LazenFajri/daspro_A11.2026.16638/commits/main)
 
-<sub>Terakhir disinkronkan otomatis pada: <b>15 Desember 2026, 19:22 WIB</b> • Dikelola oleh GitHub Actions</sub>
+<sub>Terakhir disinkronkan otomatis pada: <b>15 Desember 2026, 19:25 WIB</b> • Dikelola oleh GitHub Actions</sub>
 
 </div>
